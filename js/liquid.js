@@ -26,7 +26,7 @@
     tctx.textBaseline = 'middle';
     tctx.font = '400 100px Anton, sans-serif';
     const widest = Math.max(...TITLE.map((t) => tctx.measureText(t).width));
-    const size = Math.min((w * 0.84) / widest * 100, h * 0.38);
+    const size = Math.min((w * 0.7) / widest * 100, h * 0.27);
     tctx.font = `400 ${size}px Anton, sans-serif`;
     const lh = size * 0.98;
     TITLE.forEach((line, i) => {
