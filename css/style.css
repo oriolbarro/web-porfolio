@@ -144,7 +144,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   gap: 24px;
   margin: -28px -32px 12vh;
   padding: 24px 32px;
-  background: rgba(11, 9, 8, .75);
+  background: rgba(11, 9, 8, .3);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
@@ -400,3 +400,14 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 .projects-title.has-liquid,
 .projects-title.has-liquid span { color: transparent; }
 .title-liquid { position: absolute; pointer-events: none; }
+
+/* Fondo animado en las páginas interiores */
+.bg-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw; height: 100vh;
+  z-index: -1;
+  pointer-events: none;
+}
+body.has-bg { background: transparent; }
+html { background: var(--bg); }

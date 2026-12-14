@@ -204,7 +204,7 @@
   function frame() {
     updateTrail();
     upload(1, trailTex, trail);
-    gl.uniform1f(uTime, (performance.now() - start) / 1000);
+    gl.uniform1f(uTime, (Date.now() / 1000) % 3600);
     gl.drawArrays(gl.TRIANGLES, 0, 6);
     requestAnimationFrame(frame);
   }

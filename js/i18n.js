@@ -12,7 +12,7 @@
     // Portada
     'intro.title':   { es: ['PORFOLIO', 'BARRO'], ca: ['PORTFOLI', 'BARRO'], en: ['PORTFOLIO', 'BARRO'] },
     'intro.sub':     { es: 'Diseño de producto · Elisava', ca: 'Disseny de producte · Elisava', en: 'Product design · Elisava' },
-    'intro.start':   { es: 'Haz clic para empezar', ca: 'Clica per començar', en: 'Click to start' },
+    'intro.start':   { es: 'Click to start', ca: 'Click to start', en: 'Click to start' },
     'intro.fallback': { es: 'Porfolio<br>Barro', ca: 'Portfoli<br>Barro', en: 'Portfolio<br>Barro' },
     'title.home':    { es: 'Porfolio Barro', ca: 'Portfoli Barro', en: 'Portfolio Barro' },
 
