@@ -49,10 +49,38 @@ window.PROJECTS = {
 
   document.querySelector('.projects-title').textContent = project.name;
 
-  const gallery = root.querySelector('.detail-gallery');
-  gallery.innerHTML = project.images
-    .map((src) => `<figure><img src="${src}?v=25" alt="${project.name}" loading="lazy"></figure>`)
+  // ---------- Carrusel de fotos ----------
+  const slider = root.querySelector('.slider');
+  const slides = slider.querySelector('.slides');
+  slides.innerHTML = project.images
+    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=28" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
     .join('');
+  const items = [...slides.children];
+  const pad = (n) => String(n).padStart(2, '0');
+  slider.querySelector('.slider-total').textContent = pad(items.length);
+  let current = 0, timer = null;
+  const DELAY = 4500; // milisegundos entre foto y foto
+
+  function show(i) {
+    items[current].classList.remove('active');
+    current = (i + items.length) % items.length;
+    items[current].classList.add('active');
+    slider.querySelector('.slider-current').textContent = pad(current + 1);
+  }
+  function restart() {
+    clearInterval(timer);
+    if (items.length > 1) timer = setInterval(() => show(current + 1), DELAY);
+  }
+  if (items.length < 2) slider.classList.add('single');
+  slider.querySelector('.prev').addEventListener('click', () => { show(current - 1); restart(); });
+  slider.querySelector('.next').addEventListener('click', () => { show(current + 1); restart(); });
+  addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') { show(current - 1); restart(); }
+    if (e.key === 'ArrowRight') { show(current + 1); restart(); }
+  });
+  slider.addEventListener('mouseenter', () => clearInterval(timer));
+  slider.addEventListener('mouseleave', restart);
+  restart();
 
   function renderText() {
     const l = lang();

@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=27">
+  <link rel="stylesheet" href="css/style.css?v=28">
 </head>
 <body>
   <main class="projects-page">
@@ -20,22 +20,27 @@
       </nav>
     </header>
 
-    <a class="detail-back" href="proyectos.html" data-i18n="proj.back">← Todos los proyectos</a>
-    <h1 class="projects-title">Proyecto</h1>
-
     <section class="project-detail">
-      <div class="detail-head">
+      <div class="detail-info">
+        <a class="detail-back" href="proyectos.html" data-i18n="proj.back">← Todos los proyectos</a>
+        <h1 class="projects-title detail-title">Proyecto</h1>
         <span class="detail-tags"></span>
         <div class="about-text detail-text"></div>
       </div>
-      <div class="detail-gallery"></div>
+
+      <div class="slider" aria-roledescription="carousel">
+        <div class="slides"></div>
+        <button class="slider-arrow prev" type="button" aria-label="Anterior">←</button>
+        <button class="slider-arrow next" type="button" aria-label="Siguiente">→</button>
+        <div class="slider-count"><span class="slider-current">01</span> / <span class="slider-total">01</span></div>
+      </div>
     </section>
   </main>
 
-  <script src="js/background.js?v=27"></script>
-  <script src="js/i18n.js?v=27"></script>
-  <script src="js/projects.js?v=27"></script>
-  <script src="js/cursor.js?v=27"></script>
-  <script src="js/liquid-title.js?v=27"></script>
+  <script src="js/background.js?v=28"></script>
+  <script src="js/i18n.js?v=28"></script>
+  <script src="js/projects.js?v=28"></script>
+  <script src="js/cursor.js?v=28"></script>
+  <script src="js/liquid-title.js?v=28"></script>
 </body>
 </html>

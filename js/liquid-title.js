@@ -115,10 +115,22 @@
       tctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
       tctx.textBaseline = 'alphabetic';
       const text = (title.querySelector('.title-text') || title).innerText.trim();
-      const m = tctx.measureText(text);
-      const asc = m.actualBoundingBoxAscent, desc = m.actualBoundingBoxDescent;
-      const y = PAD + rect.height / 2 + (asc - desc) / 2;
-      tctx.fillText(text, PAD + parseFloat(cs.paddingLeft || 0), y);
+      // Parte el texto en líneas igual que el navegador (para títulos largos)
+      const maxW = title.clientWidth - parseFloat(cs.paddingLeft || 0) - parseFloat(cs.paddingRight || 0);
+      const lines = [];
+      let line = '';
+      text.split(/\s+/).forEach((word) => {
+        const test = line ? line + ' ' + word : word;
+        if (line && tctx.measureText(test).width > maxW + 1) { lines.push(line); line = word; }
+        else line = test;
+      });
+      if (line) lines.push(line);
+      const lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 0.95;
+      const cap = tctx.measureText('H').actualBoundingBoxAscent;
+      const top = PAD + (rect.height - lh * lines.length) / 2;
+      lines.forEach((l, i) => {
+        tctx.fillText(l, PAD + parseFloat(cs.paddingLeft || 0), top + lh * i + lh / 2 + cap / 2);
+      });
       upload(0, textTex, textCanvas);
 
       trail.width = 256;
