@@ -37,6 +37,17 @@
     const gl = canvas.getContext('webgl', { premultipliedAlpha: false, alpha: true });
     if (!gl) return; // sin WebGL el título se queda como texto normal
 
+    // El texto traducible va en un span interior; así, al cambiar de idioma
+    // solo se reemplaza el texto y el canvas del efecto no se borra.
+    if (title.dataset.i18n) {
+      const inner = document.createElement('span');
+      inner.className = 'title-text';
+      inner.dataset.i18n = title.dataset.i18n;
+      inner.innerHTML = title.innerHTML;
+      title.removeAttribute('data-i18n');
+      title.innerHTML = '';
+      title.appendChild(inner);
+    }
     title.classList.add('has-liquid');
     title.appendChild(canvas);
 
@@ -103,7 +114,7 @@
       tctx.fillStyle = '#fff';
       tctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
       tctx.textBaseline = 'alphabetic';
-      const text = title.innerText.trim();
+      const text = (title.querySelector('.title-text') || title).innerText.trim();
       const m = tctx.measureText(text);
       const asc = m.actualBoundingBoxAscent, desc = m.actualBoundingBoxDescent;
       const y = PAD + rect.height / 2 + (asc - desc) / 2;
