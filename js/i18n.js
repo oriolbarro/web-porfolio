@@ -31,7 +31,7 @@
     'h.about':        { es: 'Sobre <span>mí</span>', ca: 'Sobre <span>mi</span>', en: 'About <span>me</span>' },
 
     // Proyectos (de relleno: cámbialos por los tuyos)
-    'p1.name': { es: 'Proyecto uno', ca: 'Projecte u', en: 'Project one' },
+    'p1.name': { es: 'Frame', ca: 'Frame', en: 'Frame' },
     'p2.name': { es: 'Proyecto dos', ca: 'Projecte dos', en: 'Project two' },
     'p3.name': { es: 'Proyecto tres', ca: 'Projecte tres', en: 'Project three' },
     'p4.name': { es: 'Proyecto cuatro', ca: 'Projecte quatre', en: 'Project four' },
