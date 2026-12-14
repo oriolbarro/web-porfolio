@@ -271,8 +271,33 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   margin-bottom: 1.1em;
   max-width: 34em;
 }
-.about-text p:first-child { color: var(--ink); }
-.about-text p + p { color: #bdb3aa; }
+/* Jerarquía del texto: entrada grande, cuerpo gris con palabras clave en blanco, cita final */
+.about-text p { color: #a89d93; }
+.about-text strong { color: var(--ink); font-weight: 600; }
+.about-text .about-lead {
+  color: var(--ink);
+  font-size: clamp(1.5rem, 2.6vw, 2.4rem);
+  line-height: 1.2;
+  letter-spacing: -.015em;
+  margin-bottom: 1.4em;
+  max-width: 22em;
+}
+.about-text .about-lead strong { font-weight: 600; }
+.about-quote {
+  margin: 2.2em 0 1.2em;
+  padding-left: 22px;
+  border-left: 2px solid var(--ink);
+}
+.about-quote p {
+  font-family: "Anton", "Syne", sans-serif;
+  text-transform: uppercase;
+  color: var(--ink) !important;
+  font-size: clamp(2rem, 4.2vw, 3.8rem) !important;
+  line-height: 1.02 !important;
+  letter-spacing: .005em;
+  margin: 0 !important;
+  max-width: 14em;
+}
 @media (max-width: 760px) { .about { grid-template-columns: 1fr; } }
 
 /* ---------- CV ---------- */

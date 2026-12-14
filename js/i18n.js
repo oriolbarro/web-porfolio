@@ -47,29 +47,34 @@
     // Sobre mí
     'about.photo': { es: 'Tu foto aquí', ca: 'La teva foto aquí', en: 'Your photo here' },
     'about.1': {
-      es: 'Soy Oriol, estudiante de Diseño e Innovación con mención en Producto en Elisava, Barcelona.',
-      ca: 'Soc l’Oriol, estudiant de Disseny i Innovació amb menció en Producte a Elisava, Barcelona.',
-      en: 'I’m Oriol, a Design and Innovation student specialising in Product Design at Elisava, Barcelona.',
+      es: 'Soy Oriol, estudiante de <strong>Diseño e Innovación</strong> con mención en <strong>Producto</strong> en Elisava, Barcelona.',
+      ca: 'Soc l’Oriol, estudiant de <strong>Disseny i Innovació</strong> amb menció en <strong>Producte</strong> a Elisava, Barcelona.',
+      en: 'I’m Oriol, a <strong>Design and Innovation</strong> student specialising in <strong>Product Design</strong> at Elisava, Barcelona.',
     },
     'about.2': {
-      es: 'Desde siempre me ha movido la curiosidad: me gusta preguntarme por qué los objetos son cómo son, cómo están hechos y cómo podrían ser mejores. Para mí, el diseño no se queda en la pantalla, planos y bocetos. Lo que más disfruto es el trabajo en el taller, donde las ideas se convierten en realidad y se ponen a prueba de verdad.',
-      ca: 'Sempre m’ha mogut la curiositat: m’agrada preguntar-me per què els objectes són com són, com estan fets i com podrien ser millors. Per a mi, el disseny no es queda a la pantalla, als plànols i als esbossos. El que més gaudeixo és el treball al taller, on les idees es converteixen en realitat i es posen a prova de debò.',
-      en: 'I’ve always been driven by curiosity: I like asking why objects are the way they are, how they’re made and how they could be better. For me, design doesn’t stay on the screen, in drawings or sketches. What I enjoy most is working in the workshop, where ideas become real and are truly put to the test.',
+      es: 'Desde siempre me ha movido la <strong>curiosidad</strong>: me gusta preguntarme por qué los objetos son cómo son, cómo están hechos y cómo podrían ser mejores. Para mí, el diseño no se queda en la pantalla, planos y bocetos. Lo que más disfruto es <strong>el trabajo en el taller</strong>, donde las ideas se convierten en realidad y se ponen a prueba de verdad.',
+      ca: 'Sempre m’ha mogut la <strong>curiositat</strong>: m’agrada preguntar-me per què els objectes són com són, com estan fets i com podrien ser millors. Per a mi, el disseny no es queda a la pantalla, als plànols i als esbossos. El que més gaudeixo és <strong>el treball al taller</strong>, on les idees es converteixen en realitat i es posen a prova de debò.',
+      en: 'I’ve always been driven by <strong>curiosity</strong>: I like asking why objects are the way they are, how they’re made and how they could be better. For me, design doesn’t stay on the screen, in drawings or sketches. What I enjoy most is <strong>working in the workshop</strong>, where ideas become real and are truly put to the test.',
     },
     'about.3': {
-      es: 'He experimentado con materiales muy distintos, desde maderas y metales hasta biomateriales, y he probado diferentes técnicas de trabajo manual, como la carpintería japonesa o la soldadura. Cada material y cada técnica me enseñan una manera nueva de pensar un objeto.',
-      ca: 'He experimentat amb materials molt diferents, des de fustes i metalls fins a biomaterials, i he provat diverses tècniques de treball manual, com la fusteria japonesa o la soldadura. Cada material i cada tècnica m’ensenyen una manera nova de pensar un objecte.',
-      en: 'I’ve experimented with very different materials, from woods and metals to biomaterials, and tried various hand techniques such as Japanese joinery and welding. Every material and every technique teaches me a new way of thinking about an object.',
+      es: 'He experimentado con materiales muy distintos, desde <strong>maderas y metales hasta biomateriales</strong>, y he probado diferentes técnicas de trabajo manual, como la <strong>carpintería japonesa</strong> o la <strong>soldadura</strong>. Cada material y cada técnica me enseñan una manera nueva de pensar un objeto.',
+      ca: 'He experimentat amb materials molt diferents, des de <strong>fustes i metalls fins a biomaterials</strong>, i he provat diverses tècniques de treball manual, com la <strong>fusteria japonesa</strong> o la <strong>soldadura</strong>. Cada material i cada tècnica m’ensenyen una manera nova de pensar un objecte.',
+      en: 'I’ve experimented with very different materials, from <strong>woods and metals to biomaterials</strong>, and tried various hand techniques such as <strong>Japanese joinery</strong> and <strong>welding</strong>. Every material and every technique teaches me a new way of thinking about an object.',
     },
     'about.4': {
-      es: 'Soy una persona muy sociable y conecto con facilidad con la gente, algo que se nota en mi manera de trabajar. Disfruto mucho del trabajo en grupo: escuchar otros puntos de vista, repartir tareas y construir algo entre todos hace que los proyectos crezcan mucho más que si los hiciera solo. Además, hablo inglés con fluidez, lo que me permite colaborar sin barreras en equipos y contextos internacionales.',
-      ca: 'Soc una persona molt sociable i connecto fàcilment amb la gent, cosa que es nota en la meva manera de treballar. Gaudeixo molt del treball en grup: escoltar altres punts de vista, repartir tasques i construir alguna cosa entre tots fa que els projectes creixin molt més que si els fes sol. A més, parlo anglès amb fluïdesa, cosa que em permet col·laborar sense barreres en equips i contextos internacionals.',
-      en: 'I’m a very sociable person and connect easily with people, which shows in the way I work. I really enjoy teamwork: listening to other points of view, sharing out tasks and building something together makes projects grow far more than if I did them alone. I also speak fluent English, which lets me collaborate without barriers in international teams and settings.',
+      es: 'Soy una persona <strong>muy sociable</strong> y conecto con facilidad con la gente, algo que se nota en mi manera de trabajar. Disfruto mucho del <strong>trabajo en grupo</strong>: escuchar otros puntos de vista, repartir tareas y construir algo entre todos hace que los proyectos crezcan mucho más que si los hiciera solo. Además, <strong>hablo inglés con fluidez</strong>, lo que me permite colaborar sin barreras en equipos y contextos internacionales.',
+      ca: 'Soc una persona <strong>molt sociable</strong> i connecto fàcilment amb la gent, cosa que es nota en la meva manera de treballar. Gaudeixo molt del <strong>treball en grup</strong>: escoltar altres punts de vista, repartir tasques i construir alguna cosa entre tots fa que els projectes creixin molt més que si els fes sol. A més, <strong>parlo anglès amb fluïdesa</strong>, cosa que em permet col·laborar sense barreres en equips i contextos internacionals.',
+      en: 'I’m a <strong>very sociable</strong> person and connect easily with people, which shows in the way I work. I really enjoy <strong>teamwork</strong>: listening to other points of view, sharing out tasks and building something together makes projects grow far more than if I did them alone. I also <strong>speak fluent English</strong>, which lets me collaborate without barriers in international teams and settings.',
+    },
+    'about.quote': {
+      es: 'Creo que hacer es la mejor forma de pensar.',
+      ca: 'Crec que fer és la millor manera de pensar.',
+      en: 'I believe making is the best way of thinking.',
     },
     'about.5': {
-      es: 'Creo que hacer es la mejor forma de pensar. Por eso en cada proyecto trato de pasar cuanto antes de la idea al prototipo, porque es ahí donde un concepto se vuelve real.',
-      ca: 'Crec que fer és la millor manera de pensar. Per això, en cada projecte intento passar com més aviat millor de la idea al prototip, perquè és allà on un concepte es fa real.',
-      en: 'I believe making is the best way of thinking. That’s why in every project I try to move from idea to prototype as soon as possible, because that’s where a concept becomes real.',
+      es: 'Por eso en cada proyecto trato de pasar cuanto antes <strong>de la idea al prototipo</strong>, porque es ahí donde un concepto se vuelve real.',
+      ca: 'Per això, en cada projecte intento passar com més aviat millor <strong>de la idea al prototip</strong>, perquè és allà on un concepte es fa real.',
+      en: 'That’s why in every project I try to move <strong>from idea to prototype</strong> as soon as possible, because that’s where a concept becomes real.',
     },
 
     // CV
