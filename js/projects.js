@@ -25,6 +25,11 @@ window.PROJECTS = {
         'I designed it for a <strong>nomadic user</strong>: someone who often changes home or surroundings and needs objects that are <strong>light, compact and do more than one thing</strong>. The object adapts to their rhythm, not the other way round.',
         'The name comes from the English word <em>frame</em> — structure. The <strong>tubular steel structure</strong> is the skeleton of the object: it joins the materials, gives it stability and is what makes <strong>the transformation</strong> possible.',
       ],
+      pt: [
+        "<strong>Frame</strong> é um móvel transformável para a Kave Home: uma mesa de apoio com revisteiro que, ao retirar o tampo, se transforma num assento.",
+        "Desenhei-o a pensar num <strong>utilizador nómada</strong>: alguém que muda frequentemente de casa ou de ambiente e precisa de objetos <strong>leves, compactos e com mais do que uma função</strong>. O objeto adapta-se ao seu ritmo, e não o contrário.",
+        "O nome vem do inglês <em>frame</em>, estrutura ou moldura. A <strong>estrutura de tubo de aço</strong> é o esqueleto do objeto: une os materiais, dá-lhe estabilidade e é o que permite <strong>a transformação</strong>.",
+      ],
     },
   },
   brisa: {
@@ -48,6 +53,11 @@ window.PROJECTS = {
         '<strong>Brisa</strong> is a portable air-quality monitor: a small object that tells you what the air you breathe is like, wherever you are.',
         'We spend more and more time indoors, and in poorly ventilated spaces <strong>CO₂</strong> can easily rise above 1,000–2,000 ppm. Beyond that, <strong>fatigue, drowsiness and headaches</strong> appear, and it becomes harder to concentrate.',
         'I designed it mainly for <strong>offices and shared workspaces</strong>, but because it is <strong>portable</strong> it also goes with the user at home, in class or on public transport. Existing monitors are professional and complex; Brisa aims to make <strong>caring for the air</strong> simple and part of everyday life.',
+      ],
+      pt: [
+        "<strong>Brisa</strong> é um medidor portátil da qualidade do ar: um pequeno objeto que te diz como é o ar que respiras, estejas onde estiveres.",
+        "Passamos cada vez mais tempo em espaços fechados, e em interiores mal ventilados o <strong>CO₂</strong> pode ultrapassar facilmente os 1.000–2.000 ppm. A partir daí surgem <strong>cansaço, sonolência e dores de cabeça</strong>, e torna-se mais difícil concentrar-se.",
+        "Desenhei-o sobretudo a pensar em <strong>escritórios e espaços de trabalho partilhados</strong>, mas por ser <strong>portátil</strong> também acompanha o utilizador em casa, nas aulas ou nos transportes públicos. Os medidores que existem são profissionais e complexos; a Brisa quer que <strong>cuidar do ar</strong> seja algo simples e quotidiano.",
       ],
     },
   },
@@ -75,6 +85,12 @@ window.PROJECTS = {
         'It starts from the idea of the <strong>gear</strong>. Just as gears work in coordination to make a mechanism run, companies need to <strong>cooperate and share knowledge</strong> to move forward. The base lets the gears <strong>turn</strong>, reinforcing the idea of movement, innovation and connection.',
         'Each trophy has an acrylic window on top holding a material that represents its sector: <strong>wood</strong> for the primary sector, <strong>aluminium</strong> for industry and <strong>black fabric</strong> for services.',
         'I made the prototype with <strong>3D printing</strong>, filled with cement for weight and painted by hand. In production, the pieces would be cast in resin from a silicone mould and the base <strong>CNC-machined from aluminium</strong>.',
+      ],
+      pt: [
+        "<strong>Trofeu Cercle Tecnològic</strong> é o design dos troféus dos prémios Catalunya Impacta: três engrenagens cónicas de resina vermelha que encaixam entre si sobre uma base de alumínio.",
+        "Parte do conceito de <strong>engrenagem</strong>. Tal como as engrenagens trabalham de forma coordenada para que um mecanismo funcione, as empresas precisam de <strong>cooperar e partilhar conhecimento</strong> para avançar. A base permite que as engrenagens <strong>girem</strong>, reforçando a ideia de movimento, inovação e ligação.",
+        "Cada troféu tem no topo uma janela de acrílico com um material que representa o seu setor: <strong>madeira</strong> para o primário, <strong>alumínio</strong> para o industrial e <strong>tecido preto</strong> para o de serviços.",
+        "Fiz o protótipo com <strong>impressão 3D</strong>, cheio de cimento para lhe dar peso e pintado à mão. Em produção, as peças seriam feitas em resina a partir de um molde de silicone e a base em <strong>alumínio maquinado por CNC</strong>.",
       ],
     },
   },
