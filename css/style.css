@@ -387,3 +387,8 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 }
 .lang-menu button:hover { background: #221c18; color: var(--ink); }
 .lang-menu button[aria-current="true"] { color: var(--clay); }
+
+/* Selector de idioma en la portada */
+.top-right { display: flex; align-items: center; gap: 20px; }
+.lang-only { pointer-events: auto; }
+@media (max-width: 560px) { .top-right span { display: none; } }

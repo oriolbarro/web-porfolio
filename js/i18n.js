@@ -13,6 +13,7 @@
     'intro.title':   { es: ['PORFOLIO', 'BARRO'], ca: ['PORTFOLI', 'BARRO'], en: ['PORTFOLIO', 'BARRO'] },
     'intro.sub':     { es: 'Diseño de producto · Elisava', ca: 'Disseny de producte · Elisava', en: 'Product design · Elisava' },
     'intro.start':   { es: 'Haz clic para empezar', ca: 'Clica per començar', en: 'Click to start' },
+    'intro.fallback': { es: 'Porfolio<br>Barro', ca: 'Portfoli<br>Barro', en: 'Portfolio<br>Barro' },
     'title.home':    { es: 'Porfolio Barro', ca: 'Portfoli Barro', en: 'Portfolio Barro' },
 
     // Menú
@@ -99,6 +100,12 @@
     'cv.lang.ca':    { es: 'Catalán — nativo', ca: 'Català — nadiu', en: 'Catalan — native' },
     'cv.lang.es':    { es: 'Castellano — nativo', ca: 'Castellà — nadiu', en: 'Spanish — native' },
     'cv.lang.en':    { es: 'Inglés — nivel alto', ca: 'Anglès — nivell alt', en: 'English — advanced' },
+    'cv.workshop':   { es: 'Taller y materiales', ca: 'Taller i materials', en: 'Workshop & materials' },
+    'mat.wood':      { es: 'Madera', ca: 'Fusta', en: 'Wood' },
+    'mat.metal':     { es: 'Metal', ca: 'Metall', en: 'Metal' },
+    'mat.bio':       { es: 'Biomateriales', ca: 'Biomaterials', en: 'Biomaterials' },
+    'mat.joinery':   { es: 'Carpintería japonesa', ca: 'Fusteria japonesa', en: 'Japanese joinery' },
+    'mat.welding':   { es: 'Soldadura', ca: 'Soldadura', en: 'Welding' },
     'cv.contact':    { es: 'Contacto', ca: 'Contacte', en: 'Contact' },
   };
 
@@ -118,6 +125,10 @@
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const entry = T[el.dataset.i18n];
       if (entry && typeof entry[lang] === 'string') el.innerHTML = entry[lang];
+    });
+    document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+      const entry = T[el.dataset.i18nAlt];
+      if (entry) el.alt = entry[lang];
     });
     const btn = document.querySelector('.lang-btn');
     if (btn) btn.firstChild.textContent = LANGS.find((l) => l.code === lang).short;
@@ -146,8 +157,9 @@
       '</div>';
     nav.appendChild(wrap);
     const btn = wrap.querySelector('.lang-btn');
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
+    wrap.addEventListener('click', (e) => e.stopPropagation());
+    wrap.addEventListener('keydown', (e) => e.stopPropagation());
+    btn.addEventListener('click', () => {
       const open = wrap.classList.toggle('open');
       btn.setAttribute('aria-expanded', open);
     });
