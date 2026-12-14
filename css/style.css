@@ -1,4 +1,6 @@
 :root {
+  --font-title: "Archivo", "Archivo Black", sans-serif;
+  --font-text: "Archivo", system-ui, sans-serif;
   --bg: #0b0908;
   --ink: #f2ebe3;
   --muted: #8a7f76;
@@ -10,7 +12,7 @@
 html, body {
   background: var(--bg);
   color: var(--ink);
-  font-family: "Inter", system-ui, sans-serif;
+  font-family: var(--font-text);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -72,7 +74,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   display: none;
   place-items: center;
   text-align: center;
-  font-family: "Anton", "Syne", sans-serif;
+  font-family: var(--font-title);
   font-weight: 800;
   font-size: clamp(3rem, 12vw, 11rem);
   line-height: .9;
@@ -149,7 +151,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   -webkit-backdrop-filter: blur(12px);
 }
 .site-name {
-  font-family: "Anton", "Syne", sans-serif;
+  font-family: var(--font-title);
   font-weight: 400;
   font-size: 18px;
   text-transform: uppercase;
@@ -184,7 +186,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 }
 
 .projects-title {
-  font-family: "Anton", "Syne", sans-serif;
+  font-family: var(--font-title);
   font-weight: 400;
   text-transform: uppercase;
   font-size: min(11rem, calc((100vw - 64px) / 5.4));
@@ -233,7 +235,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 }
 .project-card:hover .project-info { transform: translateY(10px); }
 .project-name {
-  font-family: "Inter", system-ui, sans-serif;
+  font-family: var(--font-text);
   font-weight: 600;
   font-size: 1.25rem;
   letter-spacing: -.01em;
@@ -289,7 +291,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   border-left: 2px solid var(--ink);
 }
 .about-quote p {
-  font-family: "Anton", "Syne", sans-serif;
+  font-family: var(--font-title);
   text-transform: uppercase;
   color: var(--ink) !important;
   font-size: clamp(2rem, 4.2vw, 3.8rem) !important;
@@ -548,3 +550,27 @@ html { background: var(--bg); }
 
 .site-nav a { white-space: nowrap; }
 @media (max-width: 420px) { .site-nav { gap: 16px; } .site-nav a { font-size: 13px; } }
+
+/* ---------- Tipografía de títulos: ancha y muy gruesa (estilo Druk Wide) ---------- */
+.projects-title, .fallback-title, .site-name, .about-quote p {
+  font-family: var(--font-title);
+  font-weight: 900 !important;
+  font-stretch: 125%;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+.projects-title {
+  font-size: min(9rem, calc((100vw - 64px) / 8.4));
+  line-height: .88;
+}
+.detail-title {
+  font-size: clamp(2.4rem, 5vw, 6rem) !important;
+  line-height: .92 !important;
+}
+.site-name { font-size: 15px; letter-spacing: 0; }
+.about-quote p {
+  font-size: clamp(1.8rem, 3.4vw, 3.2rem) !important;
+  line-height: .95 !important;
+}
+body { font-family: var(--font-text); }
+.project-name { font-weight: 600; letter-spacing: -0.01em; }

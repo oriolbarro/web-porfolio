@@ -112,7 +112,10 @@
       tctx.setTransform(DPR, 0, 0, DPR, 0, 0);
       tctx.clearRect(0, 0, w, h);
       tctx.fillStyle = '#fff';
-      tctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+      const stretch = parseFloat(cs.fontStretch) >= 112 ? 'expanded' : 'normal';
+      tctx.font = `${cs.fontWeight} ${stretch} ${cs.fontSize} ${cs.fontFamily}`;
+      if ('fontStretch' in tctx) tctx.fontStretch = stretch;
+      if ('letterSpacing' in tctx) tctx.letterSpacing = cs.letterSpacing;
       tctx.textBaseline = 'alphabetic';
       const text = (title.querySelector('.title-text') || title).innerText.trim();
       // Parte el texto en líneas igual que el navegador (para títulos largos)
