@@ -2,7 +2,7 @@
 // - El texto "PORFOLIO BARRO" se dibuja en un canvas 2D y se usa como textura.
 // - El ratón pinta una "estela" en otro canvas pequeño: cada mancha guarda
 //   la dirección y la fuerza del movimiento, y se va desvaneciendo.
-// - El shader usa esa estela para desplazar el texto y el fondo, así parece líquido.
+// - El shader usa esa estela para desplazar solo el texto, así parece líquido.
 // - El fondo es un ruido animado en tonos barro que se mueve lentamente.
 (function () {
   const canvas = document.getElementById('liquid');
@@ -108,24 +108,6 @@
       return v;
     }
 
-    // Tinta corrida: suaviza el borde de la letra y lo rompe con ruido
-    // para que parezca tinta absorbida por el papel.
-    float ink(vec2 uv) {
-      float k = max(1.0, uRes.x / 1500.0);
-      vec2 px = k / uRes;
-      float s = texture2D(uText, uv).a * 0.36;
-      for (int i = 0; i < 8; i++) {
-        float a = float(i) * 0.785398;
-        vec2 dir = vec2(cos(a), sin(a));
-        s += texture2D(uText, uv + dir * px * 2.4).a * 0.05;
-        s += texture2D(uText, uv + dir * px * 4.8).a * 0.03;
-      }
-      vec2 fc = gl_FragCoord.xy / k;
-      float fiber = hash(floor(fc * 0.9));
-      float blot = noise(fc * 0.06);
-      return smoothstep(0.47, 0.56, s + (fiber - 0.5) * 0.5 + (blot - 0.5) * 0.22);
-    }
-
     void main() {
       vec2 uv = vUv;
       vec4 tr = texture2D(uTrail, uv);
@@ -138,29 +120,29 @@
 
       // Fondo: ruido que fluye lentamente en tonos barro
       float aspect = uRes.x / uRes.y;
-      vec2 p = vec2(duv.x * aspect, duv.y) * 1.6;
+      vec2 p = vec2(uv.x * aspect, uv.y) * 1.6;
       float t = uTime * 0.05;
       float q = fbm(p + vec2(t, -t * 0.7));
       float n = fbm(p + 2.2 * q + vec2(-t * 0.6, t));
       vec3 dark = vec3(0.043, 0.035, 0.031);
       vec3 clay = vec3(0.42, 0.17, 0.08);
       vec3 col = mix(dark, clay, smoothstep(0.45, 0.95, n) * 0.85);
-      col += clay * 0.35 * tr.b;
 
       // Viñeta
       vec2 c = vUv - 0.5;
       col *= 1.0 - dot(c, c) * 1.1;
 
+      // Grano de película (solo en el fondo)
+      col += (hash(vUv * uRes + fract(uTime) * 100.0) - 0.5) * 0.045;
+
       // Texto con separación de color (como un líquido que refracta)
       vec2 split = d * 0.007;
-      float tr_ = ink(duv + split);
-      float tg_ = ink(duv);
-      float tb_ = ink(duv - split);
+      float tr_ = texture2D(uText, duv + split).a;
+      float tg_ = texture2D(uText, duv).a;
+      float tb_ = texture2D(uText, duv - split).a;
       vec3 ink = vec3(0.95, 0.92, 0.89);
       col = mix(col, ink, vec3(tr_, tg_, tb_));
 
-      // Grano de película
-      col += (hash(vUv * uRes + fract(uTime) * 100.0) - 0.5) * 0.045;
 
       gl_FragColor = vec4(col, 1.0);
     }`;

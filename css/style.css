@@ -191,7 +191,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   line-height: .95;
   margin-bottom: 8vh;
 }
-.projects-title span { color: var(--clay); }
+.projects-title span { color: inherit; }
 
 /* Cuadrícula de fotos: en blanco y negro, a color y más grandes al pasar el ratón */
 .project-grid {
@@ -393,14 +393,10 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 .lang-only { pointer-events: auto; }
 @media (max-width: 560px) { .top-right span { display: none; } }
 
-/* Títulos con aspecto de tinta corrida (inspirado en Dirty Stains) */
-.projects-title,
-.fallback-title {
-  font-family: "Anton", "Syne", sans-serif;
-  font-weight: 400;
-  letter-spacing: .005em;
-  filter: url(#ink-bleed);
-}
-@media (max-width: 760px) {
-  .projects-title, .fallback-title { filter: url(#ink-bleed-sm); }
-}
+
+/* Títulos con efecto líquido: el texto real queda invisible (sigue ahí para
+   buscadores y lectores de pantalla) y se ve el canvas que lo deforma */
+.projects-title { position: relative; }
+.projects-title.has-liquid,
+.projects-title.has-liquid span { color: transparent; }
+.title-liquid { position: absolute; pointer-events: none; }
