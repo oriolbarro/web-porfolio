@@ -358,10 +358,10 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   width: 120px; height: 4px; border-radius: 4px;
   background: linear-gradient(90deg, var(--clay) 0 var(--fill), #2e2722 var(--fill) 100%);
 }
-.level[data-level="1"] { --fill: 25%; }
-.level[data-level="2"] { --fill: 50%; }
-.level[data-level="3"] { --fill: 75%; }
-.level[data-level="4"] { --fill: 100%; }
+.level[data-level="1"] { --fill: 20%; }
+.level[data-level="2"] { --fill: 45%; }
+.level[data-level="3"] { --fill: 65%; }
+.level[data-level="4"] { --fill: 85%; }
 .level { flex-direction: row-reverse; }
 .cv-link { color: var(--ink); text-decoration: none; border-bottom: 1px solid #3a322c; transition: border-color .3s ease, color .3s ease; }
 .cv-link:hover { color: var(--clay); border-color: var(--clay); }

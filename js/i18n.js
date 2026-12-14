@@ -65,8 +65,8 @@
       en: 'I’ve experimented with very different materials, from <strong>woods and metals to biomaterials</strong>, and tried various hand techniques such as <strong>Japanese joinery</strong> and <strong>welding</strong>. Every material and every technique teaches me a new way of thinking about an object.',
     },
     'about.4': {
-      es: 'Soy una persona <strong>muy sociable</strong> y conecto con facilidad con la gente, algo que se nota en mi manera de trabajar. Disfruto mucho del <strong>trabajo en grupo</strong>: escuchar otros puntos de vista, repartir tareas y construir algo entre todos hace que los proyectos crezcan mucho más que si los hiciera solo. Además, <strong>hablo inglés con fluidez</strong>, lo que me permite colaborar sin barreras en equipos y contextos internacionales.',
-      ca: 'Soc una persona <strong>molt sociable</strong> i connecto fàcilment amb la gent, cosa que es nota en la meva manera de treballar. Gaudeixo molt del <strong>treball en grup</strong>: escoltar altres punts de vista, repartir tasques i construir alguna cosa entre tots fa que els projectes creixin molt més que si els fes sol. A més, <strong>parlo anglès amb fluïdesa</strong>, cosa que em permet col·laborar sense barreres en equips i contextos internacionals.',
+      es: 'Soy una persona <strong>muy sociable</strong> y conecto con facilidad con la gente, algo que se nota en mi manera de trabajar. Disfruto mucho del <strong>trabajo en equipo</strong>: escuchar otros puntos de vista, repartir tareas y construir algo entre todos hace que los proyectos crezcan mucho más que si los hiciera solo. Además, <strong>hablo inglés con fluidez</strong>, lo que me permite colaborar sin barreras en equipos y contextos internacionales.',
+      ca: 'Soc una persona <strong>molt sociable</strong> i connecto fàcilment amb la gent, cosa que es nota en la meva manera de treballar. Gaudeixo molt del <strong>treball en equip</strong>: escoltar altres punts de vista, repartir tasques i construir alguna cosa entre tots fa que els projectes creixin molt més que si els fes sol. A més, <strong>parlo anglès amb fluïdesa</strong>, cosa que em permet col·laborar sense barreres en equips i contextos internacionals.',
       en: 'I’m a <strong>very sociable</strong> person and connect easily with people, which shows in the way I work. I really enjoy <strong>teamwork</strong>: listening to other points of view, sharing out tasks and building something together makes projects grow far more than if I did them alone. I also <strong>speak fluent English</strong>, which lets me collaborate without barriers in international teams and settings.',
     },
     'about.quote': {
@@ -81,7 +81,7 @@
     },
 
     // CV
-    'cv.edu':        { es: 'Educación', ca: 'Educació', en: 'Education' },
+    'cv.edu':        { es: 'Formación', ca: 'Formació', en: 'Education' },
     'cv.edu1.t':     { es: 'Grado en Diseño e Innovación, mención Diseño de Producto', ca: 'Grau en Disseny i Innovació, menció Disseny de Producte', en: 'BA in Design and Innovation, Product Design specialisation' },
     'cv.edu1.d':     { es: 'Elisava, Barcelona · 2024 – actualidad', ca: 'Elisava, Barcelona · 2024 – actualitat', en: 'Elisava, Barcelona · 2024 – present' },
     'cv.edu2.t':     { es: 'Bachillerato artístico', ca: 'Batxillerat artístic', en: 'Arts Baccalaureate' },
@@ -95,7 +95,7 @@
     'cv.work1.t':    { es: 'Monitor de vela', ca: 'Monitor de vela', en: 'Sailing instructor' },
     'cv.work1.d':    { es: 'Club Nàutic Sitges · Cada verano', ca: 'Club Nàutic Sitges · Cada estiu', en: 'Club Nàutic Sitges · Every summer' },
     'cv.work2.t':    { es: 'Azafato de eventos', ca: 'Hostes d’esdeveniments', en: 'Event host' },
-    'cv.work2.d':    { es: 'Organización de concursos, bailarines y mascota del Joventut Badalona (equipo de baloncesto)', ca: 'Organització de concursos, ballarins i mascota del Joventut Badalona (equip de bàsquet)', en: 'Organising contests, dancers and the mascot for Joventut Badalona (basketball team)' },
+    'cv.work2.d':    { es: 'Trabajo en eventos de cara al público: organización de concursos, bailarines y mascota del Joventut Badalona (equipo de baloncesto)', ca: 'Treball en esdeveniments de cara al públic: organització de concursos, ballarins i mascota del Joventut Badalona (equip de bàsquet)', en: 'Customer-facing work at events: organising contests, dancers and the mascot for Joventut Badalona (basketball team)' },
     'cv.work3.t':    { es: 'Control de acceso', ca: 'Control d’accés', en: 'Access control' },
     'cv.work3.d':    { es: 'Conciertos y festivales', ca: 'Concerts i festivals', en: 'Concerts and festivals' },
     'cv.work4.t':    { es: 'Camarero', ca: 'Cambrer', en: 'Waiter' },
