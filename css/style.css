@@ -152,28 +152,55 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 }
 .projects-title span { color: var(--clay); }
 
-.project-list { list-style: none; border-top: 1px solid #2a2420; }
-.project-list li { border-bottom: 1px solid #2a2420; }
-.project-list a {
-  display: grid;
-  grid-template-columns: 60px 1fr auto;
-  gap: 24px;
-  align-items: baseline;
-  padding: 28px 0;
+/* Cuadrícula de fotos: en blanco y negro, a color y más grandes al pasar el ratón */
+.project-grid {
+  columns: 3 320px;
+  column-gap: 28px;
+}
+.project-card {
+  display: block;
+  break-inside: avoid;
+  margin-bottom: 40px;
   color: var(--ink);
   text-decoration: none;
-  transition: padding .4s cubic-bezier(.2,.8,.2,1), color .3s ease;
+  position: relative;
 }
-.project-list a:hover { padding-left: 18px; color: var(--clay); }
-.project-num { font-size: 13px; color: var(--muted); }
+.project-img {
+  overflow: visible;
+}
+.project-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: grayscale(1) brightness(.85);
+  transform: scale(1);
+  transition: filter .6s ease, transform .6s cubic-bezier(.2,.8,.2,1), box-shadow .6s ease;
+}
+.project-card:hover { z-index: 2; }
+.project-card:hover .project-img img {
+  filter: grayscale(0) brightness(1);
+  transform: scale(1.05);
+  box-shadow: 0 30px 60px rgba(0,0,0,.55);
+}
+.project-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding-top: 14px;
+  transition: transform .6s cubic-bezier(.2,.8,.2,1);
+}
+.project-card:hover .project-info { transform: translateY(10px); }
 .project-name {
   font-family: "Syne", sans-serif;
   font-weight: 700;
-  font-size: clamp(1.4rem, 3.6vw, 2.8rem);
+  font-size: 1.25rem;
+  transition: color .3s ease;
 }
-.project-tags { font-size: 13px; color: var(--muted); text-align: right; }
+.project-card:hover .project-name { color: var(--clay); }
+.project-tags { font-size: 13px; color: var(--muted); }
 
-@media (max-width: 640px) {
-  .project-list a { grid-template-columns: 36px 1fr; }
-  .project-tags { grid-column: 2; text-align: left; }
+/* En móvil no hay "pasar por encima": las fotos se ven a color */
+@media (hover: none) {
+  .project-img img { filter: none; }
 }
