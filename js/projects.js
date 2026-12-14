@@ -53,8 +53,30 @@ window.PROJECTS = {
   'trofeu-cercle-tecnologic': {
     name: 'Trofeu Cercle Tecnològic',
     tags: 'p5.tags',
-    images: ['img/trofeu-cercle-tecnologic.jpg'],
-    text: null,
+    images: [
+      'img/trofeu-cercle-tecnologic.jpg', 'img/trofeu-2.jpg', 'img/trofeu-3.jpg', 'img/trofeu-4.jpg',
+      'img/trofeu-5.jpg', 'img/trofeu-6.jpg', 'img/trofeu-7.jpg',
+    ],
+    text: {
+      es: [
+        '<strong>Trofeu Cercle Tecnològic</strong> es el diseño de los galardones de los premios Catalunya Impacta: tres engranajes cónicos de resina roja que encajan entre sí sobre una base de aluminio.',
+        'Parte del concepto de <strong>engranaje</strong>. Igual que los engranajes trabajan coordinados para que un mecanismo funcione, las empresas necesitan <strong>cooperar y compartir conocimiento</strong> para avanzar. La base permite que los engranajes <strong>giren</strong>, reforzando la idea de movimiento, innovación y conexión.',
+        'Cada trofeo lleva arriba una ventana de metacrilato con un material que representa su sector: <strong>madera</strong> para el primario, <strong>aluminio</strong> para el industrial y <strong>tela negra</strong> para el de servicios.',
+        'Hice el prototipo con <strong>impresión 3D</strong>, relleno de cemento para darle peso y pintado a mano. En producción, las piezas se harían en resina a partir de un molde de silicona y la base en <strong>aluminio mecanizado por CNC</strong>.',
+      ],
+      ca: [
+        '<strong>Trofeu Cercle Tecnològic</strong> és el disseny dels guardons dels premis Catalunya Impacta: tres engranatges cònics de resina vermella que encaixen entre si sobre una base d’alumini.',
+        'Parteix del concepte d’<strong>engranatge</strong>. Igual que els engranatges treballen coordinats perquè un mecanisme funcioni, les empreses necessiten <strong>cooperar i compartir coneixement</strong> per avançar. La base permet que els engranatges <strong>girin</strong>, reforçant la idea de moviment, innovació i connexió.',
+        'Cada trofeu porta a dalt una finestra de metacrilat amb un material que representa el seu sector: <strong>fusta</strong> per al primari, <strong>alumini</strong> per a l’industrial i <strong>tela negra</strong> per al de serveis.',
+        'Vaig fer el prototip amb <strong>impressió 3D</strong>, farcit de ciment per donar-li pes i pintat a mà. En producció, les peces es farien en resina a partir d’un motlle de silicona i la base en <strong>alumini mecanitzat per CNC</strong>.',
+      ],
+      en: [
+        '<strong>Trofeu Cercle Tecnològic</strong> is the design of the awards for the Catalunya Impacta prizes: three conical red resin gears that mesh together on an aluminium base.',
+        'It starts from the idea of the <strong>gear</strong>. Just as gears work in coordination to make a mechanism run, companies need to <strong>cooperate and share knowledge</strong> to move forward. The base lets the gears <strong>turn</strong>, reinforcing the idea of movement, innovation and connection.',
+        'Each trophy has an acrylic window on top holding a material that represents its sector: <strong>wood</strong> for the primary sector, <strong>aluminium</strong> for industry and <strong>black fabric</strong> for services.',
+        'I made the prototype with <strong>3D printing</strong>, filled with cement for weight and painted by hand. In production, the pieces would be cast in resin from a silicone mould and the base <strong>CNC-machined from aluminium</strong>.',
+      ],
+    },
   },
 };
 
@@ -75,7 +97,7 @@ window.PROJECTS = {
   const slider = root.querySelector('.slider');
   const slides = slider.querySelector('.slides');
   slides.innerHTML = project.images
-    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=33" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
+    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=34" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
     .join('');
   const items = [...slides.children];
   const pad = (n) => String(n).padStart(2, '0');

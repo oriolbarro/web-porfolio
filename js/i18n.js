@@ -44,7 +44,7 @@
     'p2.tags': { es: 'Materiales · 2026', ca: 'Materials · 2026', en: 'Materials · 2026' },
     'p3.tags': { es: 'Producto · 2026', ca: 'Producte · 2026', en: 'Product · 2026' },
     'p4.tags': { es: 'Taller · 2025', ca: 'Taller · 2025', en: 'Workshop · 2025' },
-    'p5.tags': { es: 'Web · 2025', ca: 'Web · 2025', en: 'Web · 2025' },
+    'p5.tags': { es: 'Producto · 2025', ca: 'Producte · 2025', en: 'Product · 2025' },
     'p6.tags': { es: 'Biomateriales · 2025', ca: 'Biomaterials · 2025', en: 'Biomaterials · 2025' },
 
     // Sobre mí
