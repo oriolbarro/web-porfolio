@@ -7,8 +7,7 @@ window.PROJECTS = {
     name: 'Frame',
     tags: 'p1.tags',
     images: [
-      'img/frame.jpg', 'img/frame-2.jpg',
-      'img/frame-3.jpg', 'img/frame-4.jpg', 'img/frame-5.jpg', 'img/frame-6.jpg', 'img/frame-7.jpg', 'img/frame-8.jpg', 'img/frame-9.jpg', 'img/frame-10.jpg', 'img/frame-11.jpg', 'img/frame-12.jpg',
+      'img/frame.png', 'img/frame-2.jpg', 'img/frame-3.png', 'img/frame-4.png', 'img/frame-5.png', 'img/frame-6.png', 'img/frame-7.png', 'img/frame-8.png', 'img/frame-9.png', 'img/frame-10.png', 'img/frame-11.png', 'img/frame-12.png',
     ],
     text: {
       es: [
@@ -31,7 +30,9 @@ window.PROJECTS = {
   brisa: {
     name: 'Brisa',
     tags: 'p3.tags',
-    images: ['img/brisa.jpg', 'img/brisa-boton.jpg', 'img/brisa-detalle.jpg'],
+    images: [
+      'img/brisa.jpg', 'img/brisa-boton.jpg', 'img/brisa-detalle.jpg',
+    ],
     text: {
       es: [
         '<strong>Brisa</strong> es un medidor portátil de la calidad del aire: un pequeño objeto que te dice cómo es el aire que respiras, estés donde estés.',
@@ -54,8 +55,7 @@ window.PROJECTS = {
     name: 'Trofeu Cercle Tecnològic',
     tags: 'p5.tags',
     images: [
-      'img/trofeu-cercle-tecnologic.jpg', 'img/trofeu-2.jpg', 'img/trofeu-3.jpg', 'img/trofeu-4.jpg',
-      'img/trofeu-5.jpg', 'img/trofeu-6.jpg', 'img/trofeu-7.jpg',
+      'img/trofeu-cercle-tecnologic.png', 'img/trofeu-2.png', 'img/trofeu-3.png', 'img/trofeu-4.png', 'img/trofeu-5.png', 'img/trofeu-6.png', 'img/trofeu-7.png',
     ],
     text: {
       es: [
@@ -97,7 +97,7 @@ window.PROJECTS = {
   const slider = root.querySelector('.slider');
   const slides = slider.querySelector('.slides');
   slides.innerHTML = project.images
-    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=35" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
+    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=36" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
     .join('');
   const items = [...slides.children];
   const pad = (n) => String(n).padStart(2, '0');
