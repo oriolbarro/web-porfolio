@@ -125,13 +125,12 @@
       float q = fbm(p + vec2(t, -t * 0.7));
       float n = fbm(p + 2.2 * q + vec2(-t * 0.6, t));
       vec3 dark = vec3(0.043, 0.035, 0.031);
-      // Humo rojo: más cantidad y un tono más rojo, con zonas más intensas
-      vec3 red = vec3(0.58, 0.07, 0.04);
-      vec3 hot = vec3(0.85, 0.16, 0.08);
+      // Humo en tonos barro: el color de antes, pero con más cantidad
+      vec3 clay = vec3(0.42, 0.17, 0.08);
+      vec3 light = vec3(0.58, 0.26, 0.13);
       float smoke = smoothstep(0.32, 0.85, n);
-      vec3 col = mix(dark, red, smoke * 0.95);
-      col = mix(col, hot, smoothstep(0.7, 1.0, n) * 0.55);
-      vec3 clay = red;
+      vec3 col = mix(dark, clay, smoke * 0.95);
+      col = mix(col, light, smoothstep(0.72, 1.0, n) * 0.35);
 
       // Viñeta
       vec2 c = vUv - 0.5;
