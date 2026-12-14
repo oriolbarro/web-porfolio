@@ -134,12 +134,45 @@ window.PROJECTS = {
   if (items.length < 2) slider.classList.add('single');
   slider.querySelector('.prev').addEventListener('click', () => { show(current - 1); restart(); });
   slider.querySelector('.next').addEventListener('click', () => { show(current + 1); restart(); });
+  function go(dir) { if (items.length > 1) { show(current + dir); restart(); } }
   addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowLeft') { show(current - 1); restart(); }
-    if (e.key === 'ArrowRight') { show(current + 1); restart(); }
+    if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); go(-1); }
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); go(1); }
   });
-  slider.addEventListener('mouseenter', () => clearInterval(timer));
-  slider.addEventListener('mouseleave', restart);
+
+  // La página no hace scroll: al girar la rueda del ratón se pasan las fotos.
+  // Si el texto es largo y el ratón está encima, la rueda mueve el texto.
+  const info = root.querySelector('.detail-info');
+  let wheelAcc = 0, locked = false;
+  addEventListener('wheel', (e) => {
+    const overInfo = info.contains(e.target);
+    if (overInfo) {
+      const canDown = info.scrollTop + info.clientHeight < info.scrollHeight - 1;
+      const canUp = info.scrollTop > 0;
+      if ((e.deltaY > 0 && canDown) || (e.deltaY < 0 && canUp)) return;
+    }
+    e.preventDefault();
+    if (locked) return;
+    wheelAcc += e.deltaY + e.deltaX;
+    if (Math.abs(wheelAcc) > 40) {
+      go(wheelAcc > 0 ? 1 : -1);
+      wheelAcc = 0; locked = true;
+      setTimeout(() => { locked = false; }, 750);
+    }
+  }, { passive: false });
+
+  // En el móvil: deslizar el dedo sobre la foto (arriba/abajo o a los lados)
+  let touch = null;
+  slider.addEventListener('touchstart', (e) => { touch = { x: e.touches[0].clientX, y: e.touches[0].clientY }; }, { passive: true });
+  slider.addEventListener('touchend', (e) => {
+    if (!touch) return;
+    const dx = e.changedTouches[0].clientX - touch.x, dy = e.changedTouches[0].clientY - touch.y;
+    const d = Math.abs(dx) > Math.abs(dy) ? dx : dy;
+    if (Math.abs(d) > 40) go(d < 0 ? 1 : -1);
+    touch = null;
+  });
+  slider.addEventListener('touchmove', (e) => e.preventDefault(), { passive: false });
+
   restart();
 
   function renderText() {

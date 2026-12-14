@@ -594,3 +594,49 @@ body { font-family: var(--font-text); }
 .project-name { font-weight: 800 !important; font-size: 1.1rem; line-height: 1.1; }
 
 html, body { overflow-x: clip; }
+
+/* ---------- Página de proyecto en una sola pantalla ---------- */
+html:has(body.detail-page), body.detail-page { height: 100%; overflow: hidden; overscroll-behavior: none; }
+body.detail-page .projects-page {
+  height: 100vh;
+  height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 28px;
+}
+body.detail-page .site-header { margin-bottom: 3vh; flex: 0 0 auto; }
+body.detail-page .project-detail {
+  flex: 1 1 auto;
+  min-height: 0;
+  align-items: stretch;
+}
+body.detail-page .detail-info {
+  position: static;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: none;
+  padding-right: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+body.detail-page .detail-info::-webkit-scrollbar { display: none; }
+body.detail-page .detail-back { margin-bottom: 2.5vh; align-self: flex-start; }
+body.detail-page .detail-title { font-size: clamp(2.2rem, min(4.6vw, 8vh), 5.5rem) !important; margin-bottom: 2vh !important; }
+body.detail-page .detail-tags { margin-bottom: 2.5vh; }
+body.detail-page .detail-text p { font-size: clamp(.9rem, min(1.05vw, 1.9vh), 1.05rem); margin-bottom: .9em; }
+body.detail-page .detail-text .about-lead { font-size: clamp(1.05rem, min(1.5vw, 2.7vh), 1.45rem); margin-bottom: 1em; }
+body.detail-page .slider { height: 100%; max-height: none; }
+@media (max-width: 860px) {
+  body.detail-page .project-detail { grid-template-columns: 1fr; grid-template-rows: auto 1fr; gap: 16px; }
+  body.detail-page .detail-info { max-height: 42svh; justify-content: flex-start; }
+  body.detail-page .slider { height: 100%; }
+}
+
+/* Centrado vertical sin cortar el principio si el texto es largo */
+body.detail-page .detail-info { justify-content: flex-start; }
+body.detail-page .detail-info > :first-child { margin-top: auto; }
+body.detail-page .detail-info > :last-child { margin-bottom: auto; }
+body.detail-page .detail-title { font-size: clamp(2rem, min(4.6vw, 7.2vh), 5.5rem) !important; }
+body.detail-page .detail-text p { font-size: clamp(.85rem, min(1.05vw, 1.75vh), 1.05rem); }
+body.detail-page .detail-text .about-lead { font-size: clamp(1rem, min(1.5vw, 2.5vh), 1.45rem); }
