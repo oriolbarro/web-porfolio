@@ -480,3 +480,20 @@ html { background: var(--bg); }
 @media (max-width: 760px) {
   .detail-head, .detail-gallery { grid-template-columns: 1fr; }
 }
+
+.cv-points { list-style: none; margin-top: 6px; }
+.cv-points li {
+  position: relative;
+  padding-left: 16px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+.cv-points li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: .75em;
+  width: 6px; height: 1px;
+  background: var(--muted);
+}
