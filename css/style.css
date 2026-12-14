@@ -436,3 +436,47 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 }
 body.has-bg { background: transparent; }
 html { background: var(--bg); }
+
+/* ---------- Página de cada proyecto ---------- */
+.detail-back {
+  display: inline-block;
+  margin-bottom: 4vh;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color .3s ease;
+}
+.detail-back:hover { color: var(--ink); }
+.detail-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+  gap: 6vw;
+  margin-bottom: 10vh;
+}
+.detail-tags {
+  font-size: 13px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-top: .6em;
+}
+.detail-text em { font-style: italic; color: var(--ink); }
+.detail-soon { color: var(--muted); }
+.detail-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+.detail-gallery figure { margin: 0; overflow: hidden; }
+.detail-gallery figure:first-child:last-child { grid-column: 1 / -1; max-width: 900px; }
+.detail-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .8s cubic-bezier(.2,.8,.2,1);
+}
+.detail-gallery figure:hover img { transform: scale(1.03); }
+@media (max-width: 760px) {
+  .detail-head, .detail-gallery { grid-template-columns: 1fr; }
+}
