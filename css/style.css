@@ -1,0 +1,179 @@
+:root {
+  --bg: #0b0908;
+  --ink: #f2ebe3;
+  --muted: #8a7f76;
+  --clay: #c4643a;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* En ordenador escondemos el cursor normal y usamos el nuestro */
+@media (hover: hover) and (pointer: fine) {
+  html, body, a, button { cursor: none; }
+}
+
+/* ---------- Cursor ---------- */
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0; left: 0;
+  pointer-events: none;
+  z-index: 1000;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.cursor-dot {
+  width: 6px; height: 6px;
+  background: var(--ink);
+}
+.cursor-ring {
+  width: 36px; height: 36px;
+  border: 1px solid rgba(242, 235, 227, .7);
+  transition: opacity .3s ease, width .35s cubic-bezier(.2,.8,.2,1),
+              height .35s cubic-bezier(.2,.8,.2,1), background-color .35s ease,
+              border-color .35s ease;
+}
+body.cursor-visible .cursor-dot,
+body.cursor-visible .cursor-ring { opacity: 1; }
+body.cursor-hover .cursor-ring {
+  width: 64px; height: 64px;
+  background: rgba(196, 100, 58, .12);
+  border-color: var(--clay);
+}
+body.cursor-down .cursor-ring { width: 26px; height: 26px; }
+@media (hover: none), (pointer: coarse) {
+  .cursor-dot, .cursor-ring { display: none; }
+}
+
+/* ---------- Portada ---------- */
+.intro {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+#liquid {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  display: block;
+}
+.fallback-title {
+  position: absolute;
+  inset: 0;
+  display: none;
+  place-items: center;
+  text-align: center;
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+  font-size: clamp(3rem, 12vw, 11rem);
+  line-height: .9;
+  text-transform: uppercase;
+}
+.no-webgl .fallback-title { display: grid; }
+
+.top-bar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 28px 32px;
+  font-size: 13px;
+  letter-spacing: .02em;
+  color: var(--muted);
+  pointer-events: none;
+}
+.top-bar strong { color: var(--ink); font-weight: 500; }
+
+.start {
+  position: absolute;
+  left: 50%;
+  bottom: 9vh;
+  transform: translateX(-50%);
+  background: none;
+  border: none;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  letter-spacing: .35em;
+  text-transform: uppercase;
+  padding: 14px 20px;
+  animation: blink 1.1s steps(2, start) infinite;
+}
+@keyframes blink {
+  to { visibility: hidden; }
+}
+
+.fade {
+  position: fixed;
+  inset: 0;
+  background: var(--bg);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .7s ease;
+  z-index: 50;
+}
+.fade.on { opacity: 1; }
+
+/* ---------- Proyectos ---------- */
+.projects-page {
+  min-height: 100vh;
+  padding: 28px 32px 80px;
+  animation: pageIn .9s ease both;
+}
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: none; }
+}
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 12vh;
+}
+.projects-header a { color: var(--ink); text-decoration: none; }
+.projects-title {
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: clamp(2.6rem, 9vw, 8rem);
+  line-height: .9;
+  margin-bottom: 8vh;
+}
+.projects-title span { color: var(--clay); }
+
+.project-list { list-style: none; border-top: 1px solid #2a2420; }
+.project-list li { border-bottom: 1px solid #2a2420; }
+.project-list a {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  gap: 24px;
+  align-items: baseline;
+  padding: 28px 0;
+  color: var(--ink);
+  text-decoration: none;
+  transition: padding .4s cubic-bezier(.2,.8,.2,1), color .3s ease;
+}
+.project-list a:hover { padding-left: 18px; color: var(--clay); }
+.project-num { font-size: 13px; color: var(--muted); }
+.project-name {
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.4rem, 3.6vw, 2.8rem);
+}
+.project-tags { font-size: 13px; color: var(--muted); text-align: right; }
+
+@media (max-width: 640px) {
+  .project-list a { grid-template-columns: 36px 1fr; }
+  .project-tags { grid-column: 2; text-align: left; }
+}
