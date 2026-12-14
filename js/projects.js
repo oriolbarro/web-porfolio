@@ -31,7 +31,7 @@ window.PROJECTS = {
   brisa: {
     name: 'Brisa',
     tags: 'p3.tags',
-    images: ['img/brisa.jpg'],
+    images: ['img/brisa.jpg', 'img/brisa-boton.jpg', 'img/brisa-detalle.jpg'],
     text: {
       es: [
         '<strong>Brisa</strong> es un medidor portátil de la calidad del aire: un pequeño objeto que te dice cómo es el aire que respiras, estés donde estés.',
@@ -75,7 +75,7 @@ window.PROJECTS = {
   const slider = root.querySelector('.slider');
   const slides = slider.querySelector('.slides');
   slides.innerHTML = project.images
-    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=32" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
+    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=33" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
     .join('');
   const items = [...slides.children];
   const pad = (n) => String(n).padStart(2, '0');
