@@ -392,3 +392,12 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 .top-right { display: flex; align-items: center; gap: 20px; }
 .lang-only { pointer-events: auto; }
 @media (max-width: 560px) { .top-right span { display: none; } }
+
+/* Títulos con aspecto de tinta corrida (inspirado en Dirty Stains) */
+.projects-title,
+.fallback-title {
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+  letter-spacing: .01em;
+  filter: url(#ink-bleed);
+}

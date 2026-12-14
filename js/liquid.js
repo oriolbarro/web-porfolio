@@ -108,6 +108,24 @@
       return v;
     }
 
+    // Tinta corrida: suaviza el borde de la letra y lo rompe con ruido
+    // para que parezca tinta absorbida por el papel.
+    float ink(vec2 uv) {
+      float k = max(1.0, uRes.x / 1500.0);
+      vec2 px = k / uRes;
+      float s = texture2D(uText, uv).a * 0.36;
+      for (int i = 0; i < 8; i++) {
+        float a = float(i) * 0.785398;
+        vec2 dir = vec2(cos(a), sin(a));
+        s += texture2D(uText, uv + dir * px * 2.4).a * 0.05;
+        s += texture2D(uText, uv + dir * px * 4.8).a * 0.03;
+      }
+      vec2 fc = gl_FragCoord.xy / k;
+      float fiber = hash(floor(fc * 0.9));
+      float blot = noise(fc * 0.06);
+      return smoothstep(0.47, 0.56, s + (fiber - 0.5) * 0.5 + (blot - 0.5) * 0.22);
+    }
+
     void main() {
       vec2 uv = vUv;
       vec4 tr = texture2D(uTrail, uv);
@@ -135,9 +153,9 @@
 
       // Texto con separación de color (como un líquido que refracta)
       vec2 split = d * 0.007;
-      float tr_ = texture2D(uText, duv + split).a;
-      float tg_ = texture2D(uText, duv).a;
-      float tb_ = texture2D(uText, duv - split).a;
+      float tr_ = ink(duv + split);
+      float tg_ = ink(duv);
+      float tb_ = ink(duv - split);
       vec3 ink = vec3(0.95, 0.92, 0.89);
       col = mix(col, ink, vec3(tr_, tg_, tb_));
 
