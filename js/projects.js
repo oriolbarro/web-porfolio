@@ -6,7 +6,10 @@ window.PROJECTS = {
   frame: {
     name: 'Frame',
     tags: 'p1.tags',
-    images: ['img/frame.jpg', 'img/frame-2.jpg'],
+    images: [
+      'img/frame.jpg', 'img/frame-2.jpg',
+      'img/frame-3.jpg', 'img/frame-4.jpg', 'img/frame-5.jpg', 'img/frame-6.jpg', 'img/frame-7.jpg', 'img/frame-8.jpg', 'img/frame-9.jpg', 'img/frame-10.jpg', 'img/frame-11.jpg', 'img/frame-12.jpg',
+    ],
     text: {
       es: [
         '<strong>Frame</strong> es un mueble transformable para Kave Home: una mesita auxiliar con revistero que, al quitarle el tablero, se convierte en un asiento.',
@@ -72,7 +75,7 @@ window.PROJECTS = {
   const slider = root.querySelector('.slider');
   const slides = slider.querySelector('.slides');
   slides.innerHTML = project.images
-    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=28" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
+    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=31" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
     .join('');
   const items = [...slides.children];
   const pad = (n) => String(n).padStart(2, '0');
