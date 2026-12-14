@@ -401,3 +401,6 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   letter-spacing: .01em;
   filter: url(#ink-bleed);
 }
+@media (max-width: 760px) {
+  .projects-title, .fallback-title { filter: url(#ink-bleed-sm); }
+}
