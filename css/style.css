@@ -146,7 +146,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   font-family: "Syne", sans-serif;
   font-weight: 800;
   text-transform: uppercase;
-  font-size: clamp(2.6rem, 9vw, 8rem);
+  font-size: clamp(1.8rem, 8vw, 8rem);
   line-height: .9;
   margin-bottom: 8vh;
 }
@@ -192,9 +192,10 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 }
 .project-card:hover .project-info { transform: translateY(10px); }
 .project-name {
-  font-family: "Syne", sans-serif;
-  font-weight: 700;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 600;
   font-size: 1.25rem;
+  letter-spacing: -.01em;
   transition: color .3s ease;
 }
 .project-card:hover .project-name { color: var(--clay); }
