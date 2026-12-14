@@ -97,7 +97,7 @@ window.PROJECTS = {
   const slider = root.querySelector('.slider');
   const slides = slider.querySelector('.slides');
   slides.innerHTML = project.images
-    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=34" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
+    .map((src, i) => `<figure class="slide${i === 0 ? ' active' : ''}"><img src="${src}?v=35" alt="${project.name} ${i + 1}"${i ? ' loading="lazy"' : ''}></figure>`)
     .join('');
   const items = [...slides.children];
   const pad = (n) => String(n).padStart(2, '0');
