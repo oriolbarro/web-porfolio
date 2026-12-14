@@ -9,16 +9,22 @@ window.PROJECTS = {
     images: ['img/frame.jpg', 'img/frame-2.jpg'],
     text: {
       es: [
-        '<strong>Frame</strong>, del inglés <em>estructura</em> o <em>marco</em>, es el elemento principal que sostiene y organiza un objeto, otorgándole forma, estabilidad y sentido al conjunto.',
-        'En nuestro diseño, es <strong>el esqueleto del objeto</strong>, el elemento que une los materiales, es la parte que permite <strong>la función y la transformación</strong>.',
+        '<strong>Frame</strong> es un mueble transformable para Kave Home: una mesita auxiliar con revistero que, al quitarle el tablero, se convierte en un asiento.',
+        'Lo diseñé pensando en un <strong>usuario nómada</strong>: alguien que cambia a menudo de casa o de entorno y necesita objetos <strong>ligeros, compactos y que hagan más de una función</strong>. El objeto se adapta a su ritmo, y no al revés.',
+        'El nombre viene del inglés <em>frame</em>, estructura o marco. La <strong>estructura de tubo de acero</strong> es el esqueleto del objeto: une los materiales, le da estabilidad y es lo que permite <strong>la transformación</strong>.',
+        'Combina <strong>acero, madera de roble y cuero</strong>, con una estética sobria y atemporal inspirada en los clásicos de tubo de acero de <strong>Marcel Breuer y Mart Stam</strong>. Pasé por bocetos, maquetas y renders antes de construirlo en el taller, donde soldé la estructura. Se completa con accesorios, como una bandeja y una lámpara que se acoplan al marco.',
       ],
       ca: [
-        '<strong>Frame</strong>, de l’anglès <em>estructura</em> o <em>marc</em>, és l’element principal que sosté i organitza un objecte, i li dona forma, estabilitat i sentit al conjunt.',
-        'En el nostre disseny, és <strong>l’esquelet de l’objecte</strong>, l’element que uneix els materials, és la part que permet <strong>la funció i la transformació</strong>.',
+        '<strong>Frame</strong> és un moble transformable per a Kave Home: una tauleta auxiliar amb revister que, quan se li treu el tauler, es converteix en un seient.',
+        'El vaig dissenyar pensant en un <strong>usuari nòmada</strong>: algú que canvia sovint de casa o d’entorn i necessita objectes <strong>lleugers, compactes i que facin més d’una funció</strong>. L’objecte s’adapta al seu ritme, i no a l’inrevés.',
+        'El nom ve de l’anglès <em>frame</em>, estructura o marc. L’<strong>estructura de tub d’acer</strong> és l’esquelet de l’objecte: uneix els materials, li dona estabilitat i és el que permet <strong>la transformació</strong>.',
+        'Combina <strong>acer, fusta de roure i cuir</strong>, amb una estètica sòbria i atemporal inspirada en els clàssics de tub d’acer de <strong>Marcel Breuer i Mart Stam</strong>. Vaig passar per esbossos, maquetes i renders abans de construir-lo al taller, on vaig soldar l’estructura. Es completa amb accessoris, com una safata i un llum que s’acoblen al marc.',
       ],
       en: [
-        '<strong>Frame</strong> — a structure or framework — is the main element that supports and organises an object, giving the whole its shape, stability and meaning.',
-        'In our design, it is <strong>the skeleton of the object</strong>: the element that brings the materials together, the part that makes <strong>function and transformation</strong> possible.',
+        '<strong>Frame</strong> is a convertible piece of furniture for Kave Home: a side table with a magazine rack that turns into a seat when you remove the top.',
+        'I designed it for a <strong>nomadic user</strong>: someone who often changes home or surroundings and needs objects that are <strong>light, compact and do more than one thing</strong>. The object adapts to their rhythm, not the other way round.',
+        'The name comes from the English word <em>frame</em> — structure. The <strong>tubular steel structure</strong> is the skeleton of the object: it joins the materials, gives it stability and is what makes <strong>the transformation</strong> possible.',
+        'It combines <strong>steel, oak and leather</strong>, with a sober, timeless look inspired by the tubular steel classics of <strong>Marcel Breuer and Mart Stam</strong>. I went through sketches, models and renders before building it in the workshop, where I welded the structure. It is completed with accessories, such as a tray and a lamp that attach to the frame.',
       ],
     },
   },

@@ -40,7 +40,7 @@
     'p4.name': { es: 'Proyecto cuatro', ca: 'Projecte quatre', en: 'Project four' },
     'p5.name': { es: 'Trofeu Cercle Tecnològic', ca: 'Trofeu Cercle Tecnològic', en: 'Trofeu Cercle Tecnològic' },
     'p6.name': { es: 'Proyecto seis', ca: 'Projecte sis', en: 'Project six' },
-    'p1.tags': { es: 'Producto · 2026', ca: 'Producte · 2026', en: 'Product · 2026' },
+    'p1.tags': { es: 'Mobiliario · 2026', ca: 'Mobiliari · 2026', en: 'Furniture · 2026' },
     'p2.tags': { es: 'Materiales · 2026', ca: 'Materials · 2026', en: 'Materials · 2026' },
     'p3.tags': { es: 'Mobiliario · 2025', ca: 'Mobiliari · 2025', en: 'Furniture · 2025' },
     'p4.tags': { es: 'Taller · 2025', ca: 'Taller · 2025', en: 'Workshop · 2025' },
