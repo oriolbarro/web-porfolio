@@ -19,13 +19,14 @@
     // Menú
     'nav.projects':  { es: 'Proyectos', ca: 'Projectes', en: 'Projects' },
     'nav.about':     { es: 'Sobre mí', ca: 'Sobre mi', en: 'About me' },
-    'nav.cv':        { es: 'CV', ca: 'CV', en: 'CV' },
+    'nav.cv':        { es: 'Currículum', ca: 'Currículum', en: 'Curriculum' },
+    'h.cv':          { es: 'Currículum', ca: 'Currículum', en: 'Curriculum' },
     'nav.lang':      { es: 'Idioma', ca: 'Idioma', en: 'Language' },
 
     // Títulos de página
     'title.projects': { es: 'Proyectos — Porfolio Barro', ca: 'Projectes — Portfoli Barro', en: 'Projects — Portfolio Barro' },
     'title.about':    { es: 'Sobre mí — Porfolio Barro', ca: 'Sobre mi — Portfoli Barro', en: 'About me — Portfolio Barro' },
-    'title.cv':       { es: 'CV — Porfolio Barro', ca: 'CV — Portfoli Barro', en: 'CV — Portfolio Barro' },
+    'title.cv':       { es: 'Currículum — Porfolio Barro', ca: 'Currículum — Portfoli Barro', en: 'Curriculum — Portfolio Barro' },
     'h.projects':     { es: 'Proyec<span>tos</span>', ca: 'Projec<span>tes</span>', en: 'Proj<span>ects</span>' },
     'h.about':        { es: 'Sobre <span>mí</span>', ca: 'Sobre <span>mi</span>', en: 'About <span>me</span>' },
 
