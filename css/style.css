@@ -146,7 +146,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   font-family: "Syne", sans-serif;
   font-weight: 800;
   text-transform: uppercase;
-  font-size: clamp(1.8rem, 8vw, 8rem);
+  font-size: min(8rem, calc((100vw - 64px) / 12.5));
   line-height: .9;
   margin-bottom: 8vh;
 }
