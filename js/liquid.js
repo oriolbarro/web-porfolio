@@ -24,11 +24,11 @@
     tctx.fillStyle = '#f2ebe3';
     tctx.textAlign = 'center';
     tctx.textBaseline = 'middle';
-    tctx.font = '800 100px Syne, sans-serif';
+    tctx.font = '400 100px Anton, sans-serif';
     const widest = Math.max(...TITLE.map((t) => tctx.measureText(t).width));
-    const size = Math.min((w * 0.84) / widest * 100, h * 0.3);
-    tctx.font = `800 ${size}px Syne, sans-serif`;
-    const lh = size * 0.92;
+    const size = Math.min((w * 0.84) / widest * 100, h * 0.38);
+    tctx.font = `400 ${size}px Anton, sans-serif`;
+    const lh = size * 0.98;
     TITLE.forEach((line, i) => {
       tctx.fillText(line, w / 2, h / 2 + (i - (TITLE.length - 1) / 2) * lh);
     });
@@ -228,7 +228,7 @@
   }
 
   // Espera a que cargue la tipografía antes de dibujar el texto
-  const ready = document.fonts ? document.fonts.load('800 100px Syne') : Promise.resolve();
+  const ready = document.fonts ? document.fonts.load('400 100px Anton') : Promise.resolve();
   ready.catch(() => {}).then(() => {
     resize();
     addEventListener('resize', resize);

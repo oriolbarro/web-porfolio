@@ -72,7 +72,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   display: none;
   place-items: center;
   text-align: center;
-  font-family: "Syne", sans-serif;
+  font-family: "Anton", "Syne", sans-serif;
   font-weight: 800;
   font-size: clamp(3rem, 12vw, 11rem);
   line-height: .9;
@@ -149,9 +149,9 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
   -webkit-backdrop-filter: blur(12px);
 }
 .site-name {
-  font-family: "Syne", sans-serif;
-  font-weight: 800;
-  font-size: 15px;
+  font-family: "Anton", "Syne", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
   text-transform: uppercase;
   letter-spacing: .02em;
 }
@@ -184,11 +184,11 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 }
 
 .projects-title {
-  font-family: "Syne", sans-serif;
-  font-weight: 800;
+  font-family: "Anton", "Syne", sans-serif;
+  font-weight: 400;
   text-transform: uppercase;
-  font-size: min(8rem, calc((100vw - 64px) / 12.5));
-  line-height: .9;
+  font-size: min(11rem, calc((100vw - 64px) / 5.4));
+  line-height: .95;
   margin-bottom: 8vh;
 }
 .projects-title span { color: var(--clay); }
@@ -316,7 +316,7 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 .cv-download:hover { background: var(--ink); color: var(--bg); }
 @media (max-width: 640px) { .cv-section { grid-template-columns: 1fr; } }
 
-.projects-title.short { font-size: clamp(3.5rem, 16vw, 8rem); }
+.projects-title.short { font-size: clamp(4rem, 22vw, 11rem); }
 
 .site-name { color: var(--ink); text-decoration: none; transition: color .3s ease; }
 .site-name:hover { color: var(--clay); }
@@ -396,9 +396,9 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 /* Títulos con aspecto de tinta corrida (inspirado en Dirty Stains) */
 .projects-title,
 .fallback-title {
-  font-family: "Syne", sans-serif;
-  font-weight: 800;
-  letter-spacing: .01em;
+  font-family: "Anton", "Syne", sans-serif;
+  font-weight: 400;
+  letter-spacing: .005em;
   filter: url(#ink-bleed);
 }
 @media (max-width: 760px) {
