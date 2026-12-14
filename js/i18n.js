@@ -35,7 +35,7 @@
     'p2.name': { es: 'Proyecto dos', ca: 'Projecte dos', en: 'Project two' },
     'p3.name': { es: 'Brisa', ca: 'Brisa', en: 'Brisa' },
     'p4.name': { es: 'Proyecto cuatro', ca: 'Projecte quatre', en: 'Project four' },
-    'p5.name': { es: 'Proyecto cinco', ca: 'Projecte cinc', en: 'Project five' },
+    'p5.name': { es: 'Trofeu Cercle Tecnològic', ca: 'Trofeu Cercle Tecnològic', en: 'Trofeu Cercle Tecnològic' },
     'p6.name': { es: 'Proyecto seis', ca: 'Projecte sis', en: 'Project six' },
     'p1.tags': { es: 'Producto · 2026', ca: 'Producte · 2026', en: 'Product · 2026' },
     'p2.tags': { es: 'Materiales · 2026', ca: 'Materials · 2026', en: 'Materials · 2026' },
