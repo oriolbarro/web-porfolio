@@ -24,6 +24,17 @@
     'h.cv':          { es: 'Currículum', ca: 'Currículum', en: 'Curriculum', pt: "Currículo" },
     'nav.lang':      { es: 'Idioma', ca: 'Idioma', en: 'Language', pt: "Idioma" },
 
+    // Contacto
+    'nav.contact': {es: "Contacto", ca: "Contacte", en: "Contact", pt: "Contacto"},
+    'h.contact': {es: "Contacto", ca: "Contacte", en: "Contact", pt: "Contacto"},
+    'title.contact': {es: "Contacto — Porfolio Barro", ca: "Contacte — Portfoli Barro", en: "Contact — Portfolio Barro", pt: "Contacto — Portfólio Barro"},
+    'contact.lead': {es: "¿Tienes un proyecto, una propuesta de prácticas o simplemente quieres hablar? Escríbeme.", ca: "Tens un projecte, una proposta de pràctiques o simplement vols parlar? Escriu-me.", en: "Have a project, an internship offer or just want to talk? Get in touch.", pt: "Tens um projeto, uma proposta de estágio ou simplesmente queres conversar? Escreve-me."},
+    'contact.email': {es: "Email", ca: "Correu", en: "Email", pt: "Email"},
+    'contact.phone': {es: "Teléfono", ca: "Telèfon", en: "Phone", pt: "Telefone"},
+    'contact.where': {es: "Ubicación", ca: "Ubicació", en: "Location", pt: "Localização"},
+    'contact.copy': {es: "Copiar", ca: "Copiar", en: "Copy", pt: "Copiar"},
+    'contact.copied': {es: "¡Copiado!", ca: "Copiat!", en: "Copied!", pt: "Copiado!"},
+
     // Títulos de página
     'title.projects': { es: 'Proyectos — Porfolio Barro', ca: 'Projectes — Portfoli Barro', en: 'Projects — Portfolio Barro', pt: "Projetos — Portfólio Barro" },
     'title.about':    { es: 'Sobre mí — Porfolio Barro', ca: 'Sobre mi — Portfoli Barro', en: 'About me — Portfolio Barro', pt: "Sobre mim — Portfólio Barro" },

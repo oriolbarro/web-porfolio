@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title.contact">Contacto — Porfolio Barro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=45">
+</head>
+<body class="contact-page">
+  <main class="projects-page">
+    <header class="site-header">
+      <a class="site-name" href="index.html">Oriol Barro</a>
+      <nav class="site-nav">
+        <a href="proyectos.html" data-i18n="nav.projects">Proyectos</a>
+        <a href="about.html" data-i18n="nav.about">Sobre mí</a>
+        <a href="cv.html" data-i18n="nav.cv">Currículum</a>
+        <a href="contacto.html" aria-current="page" data-i18n="nav.contact">Contacto</a>
+      </nav>
+    </header>
+
+    <h1 class="projects-title" data-i18n="h.contact">Contacto</h1>
+
+    <section class="contact">
+      <p class="contact-lead" data-i18n="contact.lead">¿Tienes un proyecto, una propuesta de prácticas o simplemente quieres hablar? Escríbeme.</p>
+
+      <a class="contact-big" href="mailto:oriol.barro@gmail.com">oriol.barro@gmail.com <span aria-hidden="true">↗</span></a>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.email">Email</span>
+          <a href="mailto:oriol.barro@gmail.com">oriol.barro@gmail.com</a>
+          <button class="contact-copy" type="button" data-copy="oriol.barro@gmail.com" data-i18n="contact.copy">Copiar</button>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.phone">Teléfono</span>
+          <a href="tel:+34640709731">+34 640 709 731</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.where">Ubicación</span>
+          <span>Barcelona</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/background.js?v=45"></script>
+  <script src="js/i18n.js?v=45"></script>
+  <script src="js/cursor.js?v=45"></script>
+  <script src="js/liquid-title.js?v=45"></script>
+  <script>
+    // Botón "Copiar" del email
+    document.querySelectorAll('.contact-copy').forEach((b) => {
+      b.addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(b.dataset.copy); } catch (e) {}
+        const T = window.I18N.T, l = window.I18N.lang;
+        b.textContent = T['contact.copied'][l];
+        setTimeout(() => { b.textContent = T['contact.copy'][l]; }, 1600);
+      });
+    });
+  </script>
+</body>
+</html>
