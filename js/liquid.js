@@ -10,7 +10,8 @@
   if (!gl) { document.body.classList.add('no-webgl'); return; }
 
   const DPR = Math.min(window.devicePixelRatio || 1, 2);
-  const TITLE = ['PORFOLIO', 'BARRO'];
+  const titles = window.I18N ? window.I18N.T['intro.title'] : { es: ['PORFOLIO', 'BARRO'] };
+  let TITLE = titles[window.I18N ? window.I18N.lang : 'es'];
 
   // ---------- Canvas de texto ----------
   const textCanvas = document.createElement('canvas');
@@ -213,6 +214,12 @@
   ready.catch(() => {}).then(() => {
     resize();
     addEventListener('resize', resize);
+    // Cambio de idioma: redibuja el título
+    addEventListener('langchange', (e) => {
+      TITLE = titles[e.detail] || titles.es;
+      drawText();
+      upload(0, textTex, textCanvas);
+    });
     requestAnimationFrame(frame);
   });
 })();

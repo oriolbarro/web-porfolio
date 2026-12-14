@@ -342,3 +342,48 @@ body.cursor-down .cursor-ring { width: 26px; height: 26px; }
 .cv-link:hover { color: var(--clay); border-color: var(--clay); }
 .cv-item h3 + h3 { margin-top: 8px; }
 .about-photo { position: sticky; top: 110px; }
+
+/* ---------- Selector de idioma ---------- */
+.site-nav { align-items: center; }
+.lang { position: relative; }
+.lang-btn {
+  display: flex; align-items: center; gap: 6px;
+  background: none;
+  border: 1px solid #3a322c;
+  border-radius: 999px;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  letter-spacing: .06em;
+  padding: 6px 12px;
+  transition: border-color .3s ease;
+}
+.lang-btn:hover, .lang.open .lang-btn { border-color: var(--clay); }
+.lang-caret { font-size: 10px; transition: transform .3s ease; }
+.lang.open .lang-caret { transform: rotate(180deg); }
+.lang-menu {
+  position: absolute;
+  right: 0; top: calc(100% + 10px);
+  min-width: 150px;
+  background: #15110f;
+  border: 1px solid #2a2420;
+  border-radius: 12px;
+  padding: 6px;
+  opacity: 0;
+  transform: translateY(-6px);
+  pointer-events: none;
+  transition: opacity .25s ease, transform .25s ease;
+}
+.lang.open .lang-menu { opacity: 1; transform: none; pointer-events: auto; }
+.lang-menu button {
+  display: block; width: 100%;
+  background: none; border: none;
+  color: var(--muted);
+  font: inherit; font-size: 14px;
+  text-align: left;
+  padding: 9px 12px;
+  border-radius: 8px;
+  transition: background .2s ease, color .2s ease;
+}
+.lang-menu button:hover { background: #221c18; color: var(--ink); }
+.lang-menu button[aria-current="true"] { color: var(--clay); }
