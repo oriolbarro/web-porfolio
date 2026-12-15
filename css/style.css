@@ -709,3 +709,7 @@ body.detail-page .detail-text .about-lead { font-size: clamp(1rem, min(1.5vw, 2.
   letter-spacing: 0;
   color: var(--ink);
 }
+
+/* Foto de Sobre mí: ya viene con el filtro negro y barro aplicado */
+.about-photo { aspect-ratio: auto; background: none; }
+.about-photo img { filter: none !important; height: auto; display: block; }
