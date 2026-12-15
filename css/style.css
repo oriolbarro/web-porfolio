@@ -713,3 +713,6 @@ body.detail-page .detail-text .about-lead { font-size: clamp(1rem, min(1.5vw, 2.
 /* Foto de Sobre mí: ya viene con el filtro negro y barro aplicado */
 .about-photo { aspect-ratio: auto; background: none; }
 .about-photo img { filter: none !important; height: auto; display: block; }
+
+/* Sobre mí sin foto: el texto ocupa una sola columna */
+.about.no-photo { grid-template-columns: minmax(0, 1fr); max-width: 980px; }
